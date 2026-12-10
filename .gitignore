@@ -1,0 +1,25 @@
+# Build outputs & downloaded firmware images (too large for GitHub)
+downloads/
+out/
+
+# Working/staging directories (extracted images, Ghidra projects, large binaries)
+work/extracted/
+work/ramdisk/
+work/rootfs_stage/
+work/ramdisk.cpio
+work/mali_padded/
+work/ghidra-GLES/
+work/gralloc.icx.so
+work/dbg.txt
+work/mali_01a800_01b300.asm
+work/bt/*.apk
+work/bt/*.so
+work/bt/platform.*
+
+# IDE & OS files
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
