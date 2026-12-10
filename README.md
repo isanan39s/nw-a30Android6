@@ -32,6 +32,7 @@ Sony Walkman **NW-A30 Series (`BBDMP2_linux` / `HAGOROMO_MODEL`)** の本体 ROM
 - [docs/build-and-run.md](docs/build-and-run.md) — イメージ取得・ビルド・実機への配置・起動・BT PAN / ADB 接続手順
 - [docs/troubleshooting-and-notes.md](docs/troubleshooting-and-notes.md) — Android 4.4 → 6.0 で遭遇したハマりどころと解決策
 - [docs/eglGetDisplay-investigation.md](docs/eglGetDisplay-investigation.md) — Mali `r8p0` の `eglGetDisplay(0) == 0x0` / `R_ARM_RELATIVE` 詳細解析ログ
+- [isanan39s/nw-a30Android44](https://github.com/isanan39s/nw-a30Android44) - こっちはバージョン違い
 
 ## ディレクトリ構成
 
